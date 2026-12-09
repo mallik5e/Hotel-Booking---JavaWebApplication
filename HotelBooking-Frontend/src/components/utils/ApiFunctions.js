@@ -1,7 +1,7 @@
 import axios from 'axios'
 
 export const api = axios.create({
-    baseURL : 'https://hotel-booking-javawebapplication.onrender.com/'
+    baseURL : 'https://hotel-booking-backend-rho.vercel.app/'
 })
 
 export const getHeader = () => {
