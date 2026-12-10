@@ -1,7 +1,7 @@
 import axios from 'axios'
 
 export const api = axios.create({
-    baseURL : 'https://hotel-booking-backend-rho.vercel.app/'
+    baseURL : 'http://hotel-booking-backend-env.eba-gn9ccp5m.ap-south-1.elasticbeanstalk.com'
 })
 
 export const getHeader = () => {
